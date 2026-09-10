@@ -29,7 +29,7 @@ C++ • Python • JavaScript
 
 ### Web Development
 
-HTML • CSS • React.js • Node.js • Express.js • PHP
+HTML • CSS • React.js • Node.js
 
 ### Databases
 
@@ -37,7 +37,7 @@ MySQL
 
 ### AI / ML
 
-Generative AI • Large Language Models (LLMs) • NLP • CNNs • Vision Transformers • Prompt Engineering
+Generative AI • Large Language Models (LLMs) • NLP • CNNs • Prompt Engineering
 
 ### Cloud & DevOps
 
