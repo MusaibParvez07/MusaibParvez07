@@ -101,19 +101,6 @@ RV College of Engineering, Bengaluru
 NIELIT, Srinagar, J&K
 2022 – 2025 | **CGPA: 7.77**
 
----
-
-## 💼 Experience
-
-**Cyber Security Intern — NIELIT Srinagar**
-Jul 2025 – Sep 2025
-
-Worked on system and network log analysis, manual security testing of internal web applications, and incident-response documentation.
-
-**Data Entry Operator — Unifiers Social Ventures**
-Apr 2022 – Oct 2022
-
-Worked with high-volume structured data, validation processes, and record-keeping systems to improve data accuracy and accessibility.
 
 ---
 
