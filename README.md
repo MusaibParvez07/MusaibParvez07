@@ -1,6 +1,6 @@
 # Hi, I'm Musaib Parveez 👋
 
-### MCA @ RV College of Engineering | Software Engineering | DSA | Full-Stack | AWS | AI/ML
+### MCA @ RV College of Engineering | Software Engineering | DSA | Full-Stack | AWS | Gen-AI
 
 I'm an MCA student at **RV College of Engineering** with a strong foundation in **Data Structures & Algorithms, Object-Oriented Programming, and Software Development**.
 
@@ -15,7 +15,7 @@ Currently, I'm focused on strengthening my problem-solving skills through **DSA*
 * 🧠 Strengthening **Data Structures & Algorithms** using C++
 * 💻 Building applications with **React.js, Node.js, JavaScript, and MySQL**
 * ☁️ Developing cloud-based solutions using **AWS**
-* 🤖 Exploring **Generative AI, LLMs, NLP, and Computer Vision**
+* 🤖 Exploring **Generative AI, LLMs and Computer Vision**
 * 🐳 Learning and applying **Docker and modern development practices**
 * 🧪 Improving software quality through **testing and Agile/Scrum practices**
 
@@ -47,7 +47,7 @@ AWS • Docker • Git • GitHub
 
 ### Core CS
 
-Data Structures & Algorithms • Object-Oriented Programming • Unit Testing • Agile/Scrum
+Data Structures & Algorithms • Object-Oriented Programming • Agile/Scrum
 
 ---
 
@@ -108,7 +108,7 @@ NIELIT, Srinagar, J&K
 
 I'm preparing for **software engineering internships and entry-level opportunities**, with a focus on:
 
-**Problem Solving • Software Development • Full-Stack Development • AWS/Cloud • Applied AI/ML**
+**Problem Solving • Software Development • Full-Stack Development • AWS/Cloud • Gen-AI**
 
 I enjoy learning by building and continuously improving my technical foundations.
 
