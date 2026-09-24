@@ -1,6 +1,6 @@
 # Hi, I'm Musaib Parveez 👋
 
-### MCA @ RV College of Engineering | Software Engineering | DSA | Full-Stack | AWS | Gen-AI
+### MCA @ RV College of Engineering | Software Development | DSA | Full-Stack | AWS | Gen-AI
 
 I'm an MCA student at **RV College of Engineering** with a strong foundation in **Data Structures & Algorithms, Object-Oriented Programming, and Software Development**.
 
