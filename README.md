@@ -106,7 +106,7 @@ NIELIT, Srinagar, J&K
 
 ## 🎯 Currently
 
-I'm preparing for **software engineering internships and entry-level opportunities**, with a focus on:
+I'm doing **software engineering internships and looking forward to entry-level opportunities**, with a focus on:
 
 **Problem Solving • Full-Stack Development • AWS/Cloud • Gen-AI**
 
