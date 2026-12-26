@@ -1,8 +1,8 @@
 # Hi, I'm Musaib Parveez 👋
 
-### MCA @ RV College of Engineering | Software Development | Cloud Computing | Gen-AI
+### MCA-27 @ RVCE, Bengaluru | Software Engineering Intern @ IBM | ISDL Z Systems
 
-I'm an MCA student at **RV College of Engineering** with a strong foundation in **Data Structures & Algorithms, Object-Oriented Programming, and Software Development**.
+I'm a 2nd year MCA student at **RV College of Engineering** with a strong foundation in **Data Structures & Algorithms, Object-Oriented Programming, and Software Development**.
 
 I enjoy building practical software across **full-stack development, cloud infrastructure, and applied AI/ML**, with hands-on experience working with JavaScript, React.js, Node.js, MySQL, AWS, and modern AI technologies.
 
@@ -13,7 +13,7 @@ Currently, I'm focused on strengthening my problem-solving skills through **DSA*
 ## 🚀 What I'm Working On
 
 * 🧠 Strengthening **Data Structures & Algorithms** using C++
-* 💻 Building applications with **React.js, Node.js, JavaScript, and MySQL**
+* 💻 Building applications with **React.js, Node.js, JavaScript, MongoDB and MySQL**
 * ☁️ Developing cloud-based solutions using **AWS**
 * 🤖 Exploring **Generative AI, LLMs and Computer Vision**
 * 🐳 Learning and applying **Docker and modern development practices**
@@ -33,7 +33,7 @@ HTML • CSS • React • Express.js • Node.js
 
 ### Databases
 
-MySQL
+MySQL • MongoDB
 
 ### AI / ML
 
@@ -110,13 +110,10 @@ I'm preparing for **software engineering internships and entry-level opportuniti
 
 **Problem Solving • Full-Stack Development • AWS/Cloud • Gen-AI**
 
-I enjoy learning by building and continuously improving my technical foundations.
-
 ---
 
 ## 📫 Connect With Me
 
 * 💼 [LinkedIn](https://www.linkedin.com/in/musaib-parveez-07ms39ab/)
-* 💻 [GitHub](https://github.com/MusaibParvez07)
 
 ---
